@@ -297,8 +297,8 @@ import argparse
 from collections import OrderedDict
 from linkedin_connections_md_helpers import find_person_by_name_or_id, parse_positions_from_body, compare_positions
 
-# Insert path to hal/person code
-sys.path.insert(1, '../hal/')
+# Insert path to hal_py/person code
+sys.path.insert(1, '../hal_py/')
 import person
 
 

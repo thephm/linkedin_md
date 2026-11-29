@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 import tzlocal # pip install tzlocal
 
 import sys
-sys.path.insert(1, '../hal/')
+sys.path.insert(1, '../hal_py/')
 import person
 sys.path.insert(1, '../message_md/')
 import message_md
